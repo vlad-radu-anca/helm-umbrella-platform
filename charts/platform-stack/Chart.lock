@@ -19,7 +19,7 @@ dependencies:
   version: 5.3.9
 - name: elasticsearch-helm
   repository: oci://ghcr.io/vlad-radu-anca
-  version: 5.2.1
+  version: 5.3.0
 - name: cert-service-helm
   repository: oci://ghcr.io/vlad-radu-anca
   version: 5.2.6
@@ -56,5 +56,5 @@ dependencies:
 - name: tus-helm
   repository: oci://ghcr.io/vlad-radu-anca
   version: 5.1.10
-digest: sha256:5a42821866a8004344a9a1454eaac0416aed8cc06c68b1951852e987ef2fb5fc
-generated: "2026-10-05T06:21:12.393452721Z"
+digest: sha256:b2bc5e384fffce98c1003f6dc1d25729d9ecff066b4b7194766a5fdfdb5f622f
+generated: "2026-12-17T08:24:24.432587311Z"
